@@ -1,267 +1,382 @@
 <!DOCTYPE html>
+<html lang="ca">
 
-<html lang="ca"> <head> <meta charset="UTF-8"> <title>Exercici 7</title>
+<head>
+    <meta charset="UTF-8">
+    <title>Exercici 7</title>
 
-<style>
-    table {
-        width: 650px;
-        border: 2px solid gray;
-        border-collapse: collapse;
-        margin: auto;
-    }
+    <style>
 
-    td {
-        border: 2px solid gray;
-        padding: 5px;
-        text-align: center;
-    }
+        body {
+            font-family: Arial;
+        }
 
-    .blau {
-        background-color: blue;
-        height: 135px;
-        width: 25%;
-    }
+        table {
+            border-collapse: collapse;
+        }
 
-    .groc {
-        background-color: yellow;
-        height: 95px;
-    }
+        .principal {
+            width: 525px;
+            margin: auto;
+            border: 1px solid gray;
+        }
 
-    .vermell {
-        background-color: red;
-        height: 65px;
-        text-align: left;
-    }
+        .principal td {
+            border: 1px solid white;
+            padding: 4px;
+        }
 
-    .gris {
-        background-color: gray;
-        height: 30px;
-        text-align: right;
-    }
+        /* FORMULARI BLAU */
 
-    .rosa {
-        background-color: deeppink;
-        text-align: left;
-        vertical-align: top;
-    }
+        .formulari {
+            background-color: blue;
+            color: black;
+            text-align: center;
+            width: 155px;
+            font-family: Georgia;
+            font-size: 11px;
+        }
 
-    .verd {
-        background-color: springgreen;
-        text-align: left;
-    }
+        /* TAULA GROGA */
 
-    .lila {
-        background-color: #6200ee;
-        height: 65px;
-    }
+        .taula-groga {
+            background-color: yellow;
+            text-align: center;
+            height: 105px;
+        }
 
-    .peu {
-        background-color: lightsteelblue;
-    }
+        /* TAULA INTERIOR */
 
-    .taula-interior {
-        width: 90%;
-        border-collapse: collapse;
-        margin: auto;
-    }
+        .taula-interior {
+            border: 1px solid black;
+            margin: auto;
+            font-size: 11px;
+        }
 
-    .taula-interior td {
-        border: 1px solid black;
-        padding: 2px;
-    }
+        .taula-interior td {
+            border: 1px solid black;
+            padding: 2px;
+        }
 
-    input, select {
-        width: 100px;
-    }
+        /* ESTILS DE LLETRES */
 
-    .petit {
-        font-size: 11px;
-    }
-</style>
+        .lletres {
+            background-color: red;
+            text-align: left;
+            height: 45px;
+        }
 
+        /* ENLLAÇOS */
 
+        .enllacos {
+            background-color: gray;
+            text-align: center;
+            height: 25px;
+        }
+
+        /* LLISTES */
+
+        .ordenades {
+            background-color: deeppink;
+            width: 50%;
+            height: 100px;
+        }
+
+        .desordenades {
+            background-color: springgreen;
+            width: 50%;
+            height: 100px;
+        }
+
+        /* IMATGE */
+
+        .imatge {
+            background-color: #5500ff;
+            text-align: center;
+            height: 65px;
+        }
+
+        /* PEU DE PÀGINA */
+
+        .peu {
+            background-color: lightsteelblue;
+            text-align: center;
+            height: 35px;
+        }
+
+        h3 {
+            margin: 3px;
+            font-size: 16px;
+        }
+
+        ol, ul {
+            font-size: 12px;
+            padding-left: 30px;
+        }
+
+        input {
+            font-size: 10px;
+        }
+
+    </style>
 </head>
 
 <body>
 
-<h2>Menú</h2>
+    <h3 style="text-align: center;">Taula B. Resultat</h3>
 
-<ol>
-    <li><a href="#taulaA">Taula A. Estructura</a></li>
-    <li><a href="#taulaB">Taula B. Resultat</a></li>
-    <li><a href="#objecte">Objecte Insertat</a></li>
-</ol>
+    <!-- TAULA PRINCIPAL -->
 
-<p id="taulaB" style="text-align: center;">Taula B. Resultat</p>
+    <table class="principal">
 
-<table>
-    <tr>
-        <td class="blau" rowspan="2">
+        <tr>
 
-            <b>Formulari</b>
+            <!-- COLUMNA ESQUERRA -->
 
-            <form>
-                <p class="petit">
-                    Nom:
-                    <input type="text" name="nom">
-                </p>
+            <td style="width: 155px; padding: 0;">
 
-                <p class="petit">
-                    Email:
-                    <input type="email" name="email">
-                </p>
+                <!-- FORMULARI BLAU -->
 
-                <p class="petit">
-                    Sexe:
-                    <input type="radio" name="sexe" value="home"> Home
-                    <input type="radio" name="sexe" value="dona"> Dona
-                </p>
+                <div class="formulari">
 
-                <p class="petit">
-                    Preferències:
-                    <input type="checkbox"> HTML
-                    <input type="checkbox"> CSS
-                </p>
+                    <h3>Formulari</h3>
 
-                <p class="petit">
-                    Curs:
-                    <select>
-                        <option>1r SMX</option>
-                        <option>2n SMX</option>
-                    </select>
-                </p>
+                    <form action="#" method="post">
 
-                <input type="submit" value="Enviar">
-                <input type="reset" value="Borrar">
-            </form>
+                        Nom:
+                        <input type="text" name="nom" size="8" />
 
-        </td>
+                        <br />
 
-        <td class="vermell" colspan="2">
+                        P:
+                        <input type="password" name="password" size="8" />
 
-            <b>Aquí provar tots els estils de lletres</b>
+                        <br />
 
-            <p class="petit">
-                <b>Negreta</b>
-                <i>Itàlica</i>
-                <u>Subratllada</u>
-                <strong>Destacada</strong>
-                <em>Èmfasi</em>
-                <small>Lletra petita</small>
-            </p>
+                        SQR:
+                        <br />
 
-            <p class="petit">
-                <del>Text eliminat</del>
-                <ins>Text inserit</ins>
-                <sup>Superíndex</sup>
-                <sub>Subíndex</sub>
-            </p>
+                        <textarea name="sqr" rows="3" cols="10"></textarea>
 
-        </td>
-    </tr>
+                        <br />
 
-    <tr>
-        <td class="gris" colspan="2">
+                        Professió:
 
-            Aquí provar tots els tipus d'enllaços
+                        <input type="radio" name="professio" value="estudiant" />
+                        Estudiant
 
-            <p class="petit">
-                <a href="https://www.google.com" target="_blank">Google</a> |
-                <a href="https://www.youtube.com" target="_blank">Youtube</a> |
-                <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
-            </p>
+                        <input type="radio" name="professio" value="treball" />
+                        Treball
 
-        </td>
-    </tr>
+                        <br />
 
-    <tr>
-        <td class="groc" rowspan="2">
+                        Estat Civil:
 
-            Inserirem un altre taula
+                        <input type="radio" name="estat" value="si" />
+                        Si
 
-            <p>Taula Prova</p>
+                        <input type="radio" name="estat" value="no" />
+                        No
 
-            <table class="taula-interior">
-                <tr>
-                    <td>A</td>
-                    <td>B</td>
-                    <td>C</td>
-                    <td>D</td>
-                </tr>
+                        <br />
 
-                <tr>
-                    <td>E</td>
-                    <td></td>
-                    <td>F</td>
-                    <td></td>
-                </tr>
+                        Edat:
 
-                <tr>
-                    <td>G</td>
-                    <td>H</td>
-                    <td>I</td>
-                    <td></td>
-                </tr>
-            </table>
+                        <select name="edat">
+                            <option>Entre 16 i 20</option>
+                            <option>Entre 21 i 30</option>
+                            <option>Entre 31 i 40</option>
+                        </select>
 
-        </td>
+                        <br />
 
-        <td class="rosa">
+                        <input type="submit" value="Enviar" />
+                        <input type="reset" value="Borrar" />
 
-            <b>Exemple de llistes ordenades</b>
+                    </form>
 
-            <ol class="petit">
-                <li>Aplicacions Web</li>
-                <li>Sistemes operatius en xarxa</li>
-                <li>Seguretat</li>
-                <li>Bases de dades</li>
-            </ol>
+                </div>
 
-        </td>
+                <!-- TAULA GROGA -->
 
-        <td class="verd">
+                <div class="taula-groga">
 
-            <b>Exemple de llistes desordenades</b>
+                    <h3>Inserirem un altre taula</h3>
 
-            <ul class="petit">
-                <li>Aplicacions Web</li>
-                <li>Sistemes operatius en xarxa</li>
-                <li>Seguretat</li>
-                <li>Bases de dades</li>
-            </ul>
+                    <br />
 
-        </td>
-    </tr>
+                    Taula
+                    <br />
+                    Prova
 
-    <tr>
-        <td class="lila" colspan="2" id="objecte">
+                    <table class="taula-interior">
 
-            <b>Imatge</b>
-            <br>
+                        <tr>
+                            <td>A</td>
+                            <td>B</td>
+                            <td>C</td>
+                            <td>D</td>
+                        </tr>
 
-            <img src="https://placehold.co/150x65/ffffff/000000?text=Imatge"
-                 alt="Imatge d'exemple"
-                 width="150"
-                 height="65">
+                        <tr>
+                            <td>E</td>
+                            <td colspan="2"></td>
+                            <td>F</td>
+                        </tr>
 
-        </td>
-    </tr>
+                        <tr>
+                            <td>H</td>
+                            <td>I</td>
+                            <td>G</td>
+                            <td>J</td>
+                        </tr>
 
-    <tr>
-        <td class="peu" colspan="3">
+                    </table>
 
-            <b>Aquí hi anirà el codi font</b>
+                </div>
 
-            <p class="petit">
-                function comprovar() {
-                if (document.form1.nom.value=="")
-                alert("Falta el nom");
-                }
-            </p>
+            </td>
 
-        </td>
-    </tr>
-</table>
+            <!-- COLUMNA DRETA -->
 
+            <td style="padding: 0;">
 
-</body> </html>
+                <table style="width: 100%;">
+
+                    <!-- ESTILS DE LLETRES -->
+
+                    <tr>
+                        <td class="lletres">
+
+                            <h3>Aquí provar tots els estils de lletres</h3>
+
+                            <b>Negreta</b>
+
+                            <i>Itàlica</i>
+
+                            <u>marcada</u>
+
+                            <strong>Destacada</strong>
+
+                            <q>Entre cometes</q>
+
+                            <small>Lletra petita</small>
+
+                            <del>Remarcada</del>
+
+                            <br />
+
+                            <sub>1</sub>
+
+                            <sup>m2</sup>
+
+                        </td>
+                    </tr>
+
+                    <!-- TIPUS D'ENLLAÇOS -->
+
+                    <tr>
+                        <td class="enllacos">
+
+                            <h3>Aquí provar tots els tipus d'enllaços</h3>
+
+                            <a href="#">Tornar al menú</a> |
+
+                            <a href="#">Tornar a la Taula</a> |
+
+                            <a href="#">Estructura</a> |
+
+                            <a href="https://www.google.com" target="_blank">Google</a> |
+
+                            <a href="#">Calendari</a>
+
+                        </td>
+                    </tr>
+
+                    <!-- LLISTES ORDENADES I DESORDENADES -->
+
+                    <tr>
+
+                        <td style="padding: 0;">
+
+                            <table style="width: 100%;">
+
+                                <tr>
+
+                                    <td class="ordenades">
+
+                                        <h3>Exemple de llistes ordenades</h3>
+
+                                        <ol>
+                                            <li>Aplicacions Web</li>
+                                            <li>Sistemes operatius en xarxa</li>
+                                            <li>Seguretat</li>
+                                            <li>Bases de dades</li>
+                                        </ol>
+
+                                    </td>
+
+                                    <td class="desordenades">
+
+                                        <h3>Exemple de llistes desordenades</h3>
+
+                                        <ul>
+                                            <li>Aplicacions Web</li>
+                                            <li>Sistemes operatius en xarxa</li>
+                                            <li>Seguretat</li>
+                                            <li>Bases de dades</li>
+                                        </ul>
+
+                                    </td>
+
+                                </tr>
+
+                            </table>
+
+                        </td>
+
+                    </tr>
+
+                    <!-- IMATGE -->
+
+                    <tr>
+                        <td class="imatge">
+
+                            <h3>Imatge</h3>
+
+                            <img src="imatge.png"
+                                 width="110"
+                                 height="65"
+                                 alt="Imatge de codi font" />
+
+                        </td>
+                    </tr>
+
+                </table>
+
+            </td>
+
+        </tr>
+
+        <!-- PEU DE PÀGINA -->
+
+        <tr>
+            <td colspan="2" class="peu">
+
+                <h3>Aquí hi anirà el codi font</h3>
+
+                <code>
+                    function comprovar() {
+                    if (document.f1.nom.value=="")
+                    alert("Això no pot ser!");
+                    return 0;
+                    }
+                </code>
+
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
