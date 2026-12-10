@@ -8,7 +8,7 @@
     <style>
 
         body {
-            font-family: Arial;
+            font-family: "Times New Roman";
         }
 
         table {
@@ -17,35 +17,46 @@
 
         .principal {
             width: 525px;
+            height: 295px;
             margin: auto;
             border: 1px solid gray;
+            table-layout: fixed;
         }
 
         .principal td {
             border: 1px solid white;
-            padding: 4px;
+            padding: 2px;
         }
 
-        /* FORMULARI BLAU */
+
 
         .formulari {
             background-color: blue;
-            color: black;
+            width: 160px;
+            height: 145px;
             text-align: center;
-            width: 155px;
-            font-family: Georgia;
             font-size: 11px;
         }
 
-        /* TAULA GROGA */
+        .formulari h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+
+
 
         .taula-groga {
             background-color: yellow;
-            text-align: center;
             height: 105px;
+            text-align: center;
+            font-size: 12px;
         }
 
-        /* TAULA INTERIOR */
+        .taula-groga h3 {
+            margin: 2px;
+            font-size: 16px;
+        }
+
 
         .taula-interior {
             border: 1px solid black;
@@ -55,63 +66,91 @@
 
         .taula-interior td {
             border: 1px solid black;
-            padding: 2px;
+            padding: 1px;
         }
 
-        /* ESTILS DE LLETRES */
+
 
         .lletres {
             background-color: red;
+            height: 48px;
             text-align: left;
-            height: 45px;
+            font-size: 11px;
         }
 
-        /* ENLLAÇOS */
+        .lletres h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+
+
 
         .enllacos {
             background-color: gray;
+            height: 32px;
             text-align: center;
-            height: 25px;
+            font-size: 11px;
         }
 
-        /* LLISTES */
+        .enllacos h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+
+
 
         .ordenades {
             background-color: deeppink;
-            width: 50%;
+            width: 48%;
             height: 100px;
+            font-size: 12px;
         }
 
         .desordenades {
             background-color: springgreen;
-            width: 50%;
+            width: 52%;
             height: 100px;
+            font-size: 12px;
         }
 
-        /* IMATGE */
-
-        .imatge {
-            background-color: #5500ff;
-            text-align: center;
-            height: 65px;
-        }
-
-        /* PEU DE PÀGINA */
-
-        .peu {
-            background-color: lightsteelblue;
-            text-align: center;
-            height: 35px;
-        }
-
-        h3 {
-            margin: 3px;
-            font-size: 16px;
+        .ordenades h3,
+        .desordenades h3 {
+            font-size: 15px;
         }
 
         ol, ul {
-            font-size: 12px;
             padding-left: 30px;
+            margin-top: 8px;
+        }
+
+ 
+
+        .imatge {
+            background-color: #5500ff;
+            height: 65px;
+            text-align: center;
+        }
+
+        .imatge h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+
+
+
+        .peu {
+            background-color: lightsteelblue;
+            height: 30px;
+            text-align: center;
+        }
+
+        .peu h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .peu code {
+            font-size: 9px;
         }
 
         input {
@@ -123,19 +162,21 @@
 
 <body>
 
-    <h3 style="text-align: center;">Taula B. Resultat</h3>
+    <h3 style="text-align: center; font-size: 13px;">
+        Taula B. Resultat
+    </h3>
 
-    <!-- TAULA PRINCIPAL -->
+
 
     <table class="principal">
 
         <tr>
 
-            <!-- COLUMNA ESQUERRA -->
 
-            <td style="width: 155px; padding: 0;">
 
-                <!-- FORMULARI BLAU -->
+            <td style="width: 160px; padding: 0;">
+
+
 
                 <div class="formulari">
 
@@ -153,19 +194,23 @@
 
                         <br />
 
+                        <br />
+
                         SQR:
                         <br />
 
-                        <textarea name="sqr" rows="3" cols="10"></textarea>
+                        <textarea name="sqr" rows="3" cols="9"></textarea>
 
                         <br />
 
                         Professió:
 
-                        <input type="radio" name="professio" value="estudiant" />
+                        <input type="radio" name="professio"
+                        value="estudiant" checked="checked" />
                         Estudiant
 
-                        <input type="radio" name="professio" value="treball" />
+                        <input type="radio" name="professio"
+                        value="treball" />
                         Treball
 
                         <br />
@@ -175,7 +220,8 @@
                         <input type="radio" name="estat" value="si" />
                         Si
 
-                        <input type="radio" name="estat" value="no" />
+                        <input type="radio" name="estat"
+                        value="no" checked="checked" />
                         No
 
                         <br />
@@ -197,8 +243,7 @@
 
                 </div>
 
-                <!-- TAULA GROGA -->
-
+           
                 <div class="taula-groga">
 
                     <h3>Inserirem un altre taula</h3>
@@ -213,6 +258,7 @@
 
                         <tr>
                             <td>A</td>
+                            <td></td>
                             <td>B</td>
                             <td>C</td>
                             <td>D</td>
@@ -220,7 +266,9 @@
 
                         <tr>
                             <td>E</td>
-                            <td colspan="2"></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
                             <td>F</td>
                         </tr>
 
@@ -228,6 +276,7 @@
                             <td>H</td>
                             <td>I</td>
                             <td>G</td>
+                            <td></td>
                             <td>J</td>
                         </tr>
 
@@ -237,18 +286,21 @@
 
             </td>
 
-            <!-- COLUMNA DRETA -->
 
             <td style="padding: 0;">
 
                 <table style="width: 100%;">
 
-                    <!-- ESTILS DE LLETRES -->
-
+  
                     <tr>
+
                         <td class="lletres">
 
-                            <h3>Aquí provar tots els estils de lletres</h3>
+                            <h3>
+                                Aquí provar tots els estils de lletres
+                            </h3>
+
+                            <br />
 
                             <b>Negreta</b>
 
@@ -262,23 +314,26 @@
 
                             <small>Lletra petita</small>
 
-                            <del>Remarcada</del>
+                            <b>Remarcada</b> logo
 
                             <br />
 
-                            <sub>1</sub>
-
-                            <sup>m2</sup>
+                            = 1; m<sup>2</sup>
 
                         </td>
+
                     </tr>
 
-                    <!-- TIPUS D'ENLLAÇOS -->
 
                     <tr>
+
                         <td class="enllacos">
 
-                            <h3>Aquí provar tots els tipus d'enllaços</h3>
+                            <h3>
+                                Aquí provar tots els tipus d'enllaços
+                            </h3>
+
+                            <br />
 
                             <a href="#">Tornar al menú</a> |
 
@@ -286,15 +341,16 @@
 
                             <a href="#">Estructura</a> |
 
-                            <a href="https://www.google.com" target="_blank">Google</a> |
+                            <a href="https://www.google.com"
+                            target="_blank">Google</a> |
 
                             <a href="#">Calendari</a>
 
                         </td>
+
                     </tr>
 
-                    <!-- LLISTES ORDENADES I DESORDENADES -->
-
+          
                     <tr>
 
                         <td style="padding: 0;">
@@ -303,9 +359,13 @@
 
                                 <tr>
 
+                         
+
                                     <td class="ordenades">
 
-                                        <h3>Exemple de llistes ordenades</h3>
+                                        <h3>
+                    
+                                        </h3>
 
                                         <ol>
                                             <li>Aplicacions Web</li>
@@ -316,9 +376,12 @@
 
                                     </td>
 
+
                                     <td class="desordenades">
 
-                                        <h3>Exemple de llistes desordenades</h3>
+                                        <h3>
+                                            Exemple de llistes desordenades
+                                        </h3>
 
                                         <ul>
                                             <li>Aplicacions Web</li>
@@ -337,19 +400,19 @@
 
                     </tr>
 
-                    <!-- IMATGE -->
-
                     <tr>
+
                         <td class="imatge">
 
                             <h3>Imatge</h3>
 
                             <img src="imatge.png"
-                                 width="110"
-                                 height="65"
-                                 alt="Imatge de codi font" />
+                            width="110"
+                            height="65"
+                            alt="Imatge de codi font" />
 
                         </td>
+
                     </tr>
 
                 </table>
@@ -358,15 +421,15 @@
 
         </tr>
 
-        <!-- PEU DE PÀGINA -->
 
         <tr>
+
             <td colspan="2" class="peu">
 
                 <h3>Aquí hi anirà el codi font</h3>
 
                 <code>
-                    function comprovar() {
+                    function comprovar(){
                     if (document.f1.nom.value=="")
                     alert("Això no pot ser!");
                     return 0;
@@ -374,6 +437,7 @@
                 </code>
 
             </td>
+
         </tr>
 
     </table>
